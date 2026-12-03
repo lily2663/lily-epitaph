@@ -38,6 +38,8 @@
     ]},
     {"id":"welcome","label":"欢迎页","fields":[
       {"path":"params.welcome.enabled","label":"启用欢迎页","type":"boolean"},
+      {"path":"params.welcome.background","label":"日间壁纸路径","type":"url","help":"欢迎页与内页共用；支持图片、GIF、MP4 和 WebM，可在“外观”页上传。留空使用主题默认壁纸。"},
+      {"path":"params.welcome.backgroundDark","label":"夜间壁纸路径","type":"url","help":"用于深色模式；支持图片、GIF、MP4 和 WebM，可在“外观”页上传。留空使用主题默认壁纸。"},
       {"path":"params.welcome.backgroundFit","label":"日间壁纸显示比例","type":"select","default":"cover","options":[{"value":"cover","label":"铺满屏幕 · 允许裁切"},{"value":"contain","label":"完整原比例 · 不裁切"}],"help":"适用于图片、GIF 和视频；完整原比例不会裁切，手机竖屏可能出现留白。夜间壁纸不受影响。"},
       {"path":"params.welcome.backgroundEffect","label":"日间壁纸色彩效果","type":"select","default":"watercolor","options":[{"value":"original","label":"原图原色 · 不叠加效果"},{"value":"watercolor","label":"水彩融合 · 半透明混合"}],"help":"原图原色会关闭日间透明混合、渐变遮罩和环境色晕。"},
       {"path":"params.welcome.titleBefore","label":"标题前缀","type":"string"},
